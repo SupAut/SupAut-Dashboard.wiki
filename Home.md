@@ -30,8 +30,22 @@ Description | Aim to study the existing and new technologies in guiding an Autis
 RO5 | Research Limitations and future improvements of the project
 Description | Being aware of the limitations of this specific research concerning to focus on the objectives . Therefore the findings can be stored for future researches
 
-</div><p dir="ltr" style="line-height:1.7999999999999998;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:'Times New Roman';color:#666666;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Table 2 : Research Objectives</span></p><h3 dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:16pt;margin-bottom:4pt;"><span style="font-size:12pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">1.9.2 Academic Objectives</span></h3></b><!--EndFragment-->
-</body>
-</html>
+</div><p dir="ltr" style="line-height:1.7999999999999998;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:'Times New Roman';color:#666666;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Table 2 : Research Objectives</span></p><h3 dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:16pt;margin-bottom:4pt;"><span style="font-size:12pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-aadfa6af-7fff-cc8b-6122-60cb4526f8fa"><h3 dir="ltr" style="line-height:1.7999999999999998;text-align: justify;margin-top:16pt;margin-bottom:4pt;"><span style="font-size:12pt;font-family:'Times New Roman';color:#000000;background-color:transparent;font-weight:700;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">1.9.2 Academic Objectives</span></h3><div dir="ltr" style="margin-left:36pt;" align="left">
+
+AO1 | Learn how a  project development works
+-- | --
+Description | Developing the project calls for teamwork skills. This project offers the right set of circumstances to research and understand those requirements; experience developing, documenting and implementing real world solutions.
+AO2 | Learn to design a software system model
+Description | Designing a solid software model through applying theoretical understanding of software design to create a model solution is the academic objective.
+AO3 | Learn to use Machine Learning technologies
+Description | This project uses Machine Learning techniques which are relevant to the Modules upcoming. Therefore gaining knowledge about this is an academic objective
+AO4 | Learn to use relevant resources properly.
+Description | Learning to use the available relevant resources properly and effectively is an academic objective
+AO5 | Learn to develop the software
+Description | Overall developing a completely functional software program holds almost all of the academic objectives. It offers the possibility to look at the entire view of the operations undertaken withinside the software both backend and frontend development, implementation, organisation of code and more.
+
+</div><p dir="ltr" style="line-height:1.7999999999999998;text-align: center;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:'Times New Roman';color:#666666;background-color:transparent;font-weight:400;font-style:italic;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Table 9 : Technology Stack</span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
